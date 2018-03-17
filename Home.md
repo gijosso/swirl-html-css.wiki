@@ -1,4 +1,4 @@
-# Swirl 2018 - Subject React
+# Swirl 2018 - Subject HTML CSS
 Author: Thomas Josso <thomas.josso@gmail.com>
 
 
